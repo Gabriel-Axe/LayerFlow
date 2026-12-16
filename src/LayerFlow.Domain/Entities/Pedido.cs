@@ -1,0 +1,26 @@
+namespace LayerFlow.Domain.Entities;
+
+public class Pedido
+{
+    public int Id { get; set; }
+    public string Codigo { get; set; }
+    public string CodigoExterno { get; set; }
+    public int ClienteId { get; set; }
+    public string Observacoes { get; set; }
+    public string MotivoCancelamento { get; set; }
+
+    // WARN: Falta: Origem, Status, TipoEntrega
+
+    // WARN: Verificar tipo correto
+    // public DateTime DataCriacao { get; set; }
+    // public DateTime DataAtualizacao { get; set; }
+
+
+    // WARN: Verificar implementacao correta
+    // public ICollection<ItemPedido> Itens { get; set; }
+    // public ICollection<HistoricoStatusPedido> HistoricoStatus { get; set; }
+    // >
+    // public Cliente Cliente { get; set; }
+    // public Orcamento Orcamento { get; set; }
+    // public Entrega Entrega { get; set; }
+}
