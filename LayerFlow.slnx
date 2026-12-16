@@ -1,2 +1,8 @@
 <Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LayerFlow.Domain/LayerFlow.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LayerFlow.UnitTests/LayerFlow.UnitTests.csproj" />
+  </Folder>
 </Solution>
