@@ -1,3 +1,5 @@
+using LayerFlow.Domain.Enums;
+
 namespace LayerFlow.Domain.Entities;
 
 public class Entrega
@@ -9,6 +11,8 @@ public class Entrega
     public string CodigoRastreio { get; set; }
     public string RecebidoPor { get; set; }
 
+    public TipoEntrega Tipo { get; set; }
+
     // WARN: Verificar tipo e regras de negocio
     // public decimal ValorFrete { get; set; }
     // public DateTime? DataEnvio { get; set; }
@@ -16,6 +20,4 @@ public class Entrega
 
     // WARN: Verificar implementacao correta
     public Pedido Pedido { get; set; }
-
-    // WARN: Falta: Tipo
 }

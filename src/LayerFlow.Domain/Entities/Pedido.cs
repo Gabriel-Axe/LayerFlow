@@ -1,3 +1,5 @@
+using LayerFlow.Domain.Enums;
+
 namespace LayerFlow.Domain.Entities;
 
 public class Pedido
@@ -9,7 +11,9 @@ public class Pedido
     public string Observacoes { get; set; }
     public string MotivoCancelamento { get; set; }
 
-    // WARN: Falta: Origem, Status, TipoEntrega
+    public OrigemPedido Origem { get; set; }
+    public StatusPedido Status { get; set; }
+    public TipoEntrega TipoEntrega { get; set; }
 
     // WARN: Verificar tipo correto
     // public DateTime DataCriacao { get; set; }

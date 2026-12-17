@@ -1,3 +1,5 @@
+using LayerFlow.Domain.Enums;
+
 namespace LayerFlow.Domain.Entities;
 
 public class HistoricoStatusPedido
@@ -8,7 +10,8 @@ public class HistoricoStatusPedido
     public string Usuario { get; set; }
     public string Observacao { get; set; }
 
-    // WARN: Falta: StatusAnterior, StatusNovo
+    public StatusPedido StatusAnterior { get; set; }
+    public StatusPedido StatusNovo { get; set; }
 
     // WARN: Implementar de forma correta
     // public Pedido Pedido { get; set; }

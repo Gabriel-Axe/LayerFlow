@@ -1,3 +1,5 @@
+using LayerFlow.Domain.Enums;
+
 namespace LayerFlow.Domain.Entities;
 
 public class Impressora
@@ -7,8 +9,9 @@ public class Impressora
     public string Modelo { get; set; }
     public bool Ativa { get; set; }
 
+    public Tecnologia Tecnologia { get; set; }
+    public StatusImpressora Status { get; set; }
+
     // WARN: Algo semelhante, ver implemetnacaocorreta
     // public ICollection<OrdemProducao> OrdensProducao { get; set; }
-
-    // WARN: Falta: Tecnologia, Status
 }
