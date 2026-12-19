@@ -20,6 +20,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\LayerFlow.Domain\LayerFlow.Domain.csproj" />
+    <ProjectReference Include="..\..\src\LayerFlow.Infrastructure\LayerFlow.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\LayerFlow.Application\LayerFlow.Application.csproj" />
   </ItemGroup>
 
 </Project>
