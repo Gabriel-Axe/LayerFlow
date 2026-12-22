@@ -1,0 +1,11 @@
+@LayerFlow.Api_HostAddress = http://localhost:5182
+
+GET {{LayerFlow.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LayerFlow.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
