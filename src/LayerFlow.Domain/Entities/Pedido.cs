@@ -2,6 +2,8 @@ using LayerFlow.Domain.Enums;
 
 namespace LayerFlow.Domain.Entities;
 
+// TODO: Colocar metodo para alterar status
+
 public class Pedido
 {
     public int Id { get; set; }

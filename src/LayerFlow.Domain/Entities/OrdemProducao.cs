@@ -1,3 +1,5 @@
+using LayerFlow.Domain.Enums;
+
 namespace LayerFlow.Domain.Entities;
 
 public class OrdemProducao

@@ -1,4 +1,11 @@
+using LayerFlow.Domain.Enums;
+
 namespace LayerFlow.Domain.Entities;
+
+// TODO: Colocar metodo para adicionar material ao estoque
+// WARN: Talvez eu deveria deixar explicito no metodo o armazenamento usa gramas
+// WARN: Faria sentido colocar funcoes de set (ou parametros computados) para estoque minimo
+// e outros?
 
 public class Material
 {
