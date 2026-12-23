@@ -21,6 +21,8 @@ public class Material
     // Eh mesmo isto que eh pedido?
     public TipoMaterial Tipo { get; set; }
 
+    public bool EstoqueBaixo => EstoqueGramas <= EstoqueMinimoGramas;
+
     // WARN: Verificar regras de negocio
     // public decimal CustoPorKg { get; set; }
     // public decimal EstoqueGramas { get; set; }
