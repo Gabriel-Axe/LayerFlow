@@ -19,4 +19,27 @@ public class Cliente
 
     // WARN: Algo assim, verificar maneira exata
     // public ICollection<Pedido> Pedidos { get; set; }
+    public void Atualizar(
+      string? nome,
+      string? email,
+      string? telefone,
+      string? cep,
+      string? logradouro,
+      string? numero,
+      string? complemento,
+      string? bairro,
+      string? cidade,
+      string? uf)
+    {
+      Nome = nome;
+      Email = email;
+      Telefone = telefone;
+      Cep = cep;
+      Logradouro = logradouro;
+      Numero = numero;
+      Complemento = complemento;
+      Bairro = bairro;
+      Cidade = cidade;
+      Uf = uf;
+    }
 }

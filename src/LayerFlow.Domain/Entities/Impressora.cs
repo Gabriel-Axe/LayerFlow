@@ -14,4 +14,9 @@ public class Impressora
 
     // WARN: Algo semelhante, ver implemetnacaocorreta
     // public ICollection<OrdemProducao> OrdensProducao { get; set; }
+
+    public void Atualizar(string nome)
+    {
+      Nome = nome;
+    }
 }
