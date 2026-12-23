@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/LayerFlow.Api/LayerFlow.Api.csproj" />
     <Project Path="src/LayerFlow.Application/LayerFlow.Application.csproj" />
     <Project Path="src/LayerFlow.Domain/LayerFlow.Domain.csproj" />
     <Project Path="src/LayerFlow.Infrastructure/LayerFlow.Infrastructure.csproj" />
