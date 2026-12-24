@@ -2,7 +2,7 @@ using LayerFlow.Infrastructure.Interfaces;
 
 namespace LayerFlow.Infrastructure;
 
-public interface IImpressoraRepository : ICrudRepository<CadastroImpressoraDTO> 
+public interface IImpressoraRepository
 {
   public Task RegistrarAsync(CadastroClienteDTO dto);
   public Task deletarAsync(int id);
