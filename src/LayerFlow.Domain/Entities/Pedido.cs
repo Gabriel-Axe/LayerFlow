@@ -29,4 +29,29 @@ public class Pedido
     // public Cliente Cliente { get; set; }
     // public Orcamento Orcamento { get; set; }
     // public Entrega Entrega { get; set; }
+
+    public Pedido() {}
+
+    // TODO: Organizar melhor isto
+    public Pedido(
+      int id,
+      string codigo,
+      string codigoExterno,
+      int clienteId,
+      string observacoes,
+      string motivoCancelamento,
+      OrigemPedido origem,
+      StatusPedido status,
+      TipoEntrega tipoEntrega) 
+    {
+    Id = id;
+    Codigo = codigo;
+    CodigoExterno = codigoExterno;
+    ClienteId = clienteId;
+    Observacoes = observacoes;
+    MotivoCancelamento = motivoCancelamento;
+    Origem = origem;
+    Status = status;
+    TipoEntrega = tipoEntrega;
+    }
 }

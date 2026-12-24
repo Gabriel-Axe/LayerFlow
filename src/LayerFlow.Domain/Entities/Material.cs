@@ -31,4 +31,15 @@ public class Material
     // WARN: Verificar meio correto
     // public ICollection<ItemPedido> ItensPedido { get; set; }
     // public ICollection<MovimentacaoEstoque> MovimentacoesEstoque { get; set; }
+
+    public Material() {}
+    public Material(int id, string sku, string nome, string cor, string marca, bool ativo)
+    {
+      Id = id;
+      Sku = sku;
+      Nome = nome;
+      Cor = cor;
+      Marca = marca;
+      Ativo = ativo;
+    }
 }
