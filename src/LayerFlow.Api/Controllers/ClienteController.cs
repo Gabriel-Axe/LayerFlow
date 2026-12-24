@@ -6,7 +6,7 @@ using LayerFlow.Application.Interfaces;
 using LayerFlow.Application.Services;
 
 [ApiController]
-[Route("[controller]")]
+[Route("/api/clientes")]
 public class ClienteController : ControllerBase
 {
 
