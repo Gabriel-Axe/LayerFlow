@@ -14,6 +14,17 @@ public class MaterialService : IMaterialService
       return historico;
     }
 
+    public async Task<List<MaterialSimplesDto>> MateriaisEstoqueBaixo()
+    {
+      var listaMateriais = await _repository.TodosAsync();
+      var estoqueBaixo = await listaMateriais
+                            .Where(m => m.Quantidade < m.QuantidadeMinima)
+                            .Where(m => m.Ativo = true)
+                            .ToListAsync();
+
+      return estoqueBaixo;
+    }
+
     public async Task<MaterialAjusteSimplesDto> RealizarAjusteEmInventario(MaterialAjusteDto dto)
     {
       // WARN: Ha espaco para utilizar cache aqui, mas ha o problema de corrida

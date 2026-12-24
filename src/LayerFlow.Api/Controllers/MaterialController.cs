@@ -15,6 +15,14 @@ public class MaterialController : ControllerBase
   }
 
   [HttpPost("{id}/movimentacoes")]
+  public async Task<IActionResult<List<MaterialSimplesDto>>> MateriaisEstoqueBaixo() 
+  {
+
+    var materiaisEstoqueBaixo = await _service.ObterRelatorioBaixoEstoque();
+    return materiaisEstoqueBaixo;
+  }
+
+  [HttpPost("{id}/movimentacoes")]
   public Task<IActionResult<MaterialAjusteSimplesDto>> AjustarEstoque(int id, [FromBody] MaterialAjusteDto dto)
   {
     // TODO: Esqueci de colocar neste, e em todos os outros controles, IActionResult
